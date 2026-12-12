@@ -22,9 +22,6 @@ public static class TypeArrayExtension
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     public static int ToHashKey(this System.Type[]? types)
     {
-        if (types is null)
-            return 0;
-
         return ((System.ReadOnlySpan<System.Type>)types).ToHashKey();
     }
 }
